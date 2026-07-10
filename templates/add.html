@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Add Student</h2>
+
+<form method="POST">
+
+    <label>Name:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Age:</label><br>
+    <input type="number" name="age" required><br><br>
+
+    <button type="submit">Add Student</button>
+
+</form>
+
+<br>
+
+<a href="{{ url_for('students') }}">
+    View Students
+</a>
+
+{% endblock %}

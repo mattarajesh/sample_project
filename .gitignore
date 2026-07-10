@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+
+# Spyder files
+.spyproject/
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Database files (if local)
+*.db
+
+# Compiled Python files
+*.pyc

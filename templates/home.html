@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Welcome to Student Management System</h2>
+
+<p>
+This project is built using <strong>Flask</strong> and <strong>MySQL</strong>.
+</p>
+
+<h3>Available Operations</h3>
+
+<ul>
+    <li>Add a New Student</li>
+    <li>View Student List</li>
+    <li>Update Student Details</li>
+    <li>Delete a Student</li>
+</ul>
+
+<br>
+
+<a href="{{ url_for('add') }}">
+    <button>Add Student</button>
+</a>
+
+<a href="{{ url_for('students') }}">
+    <button>View Students</button>
+</a>
+
+<a href="{{ url_for('update') }}">
+    <button>Update Student</button>
+</a>
+
+<a href="{{ url_for('delete') }}">
+    <button>Delete Student</button>
+</a>
+
+{% endblock %}
